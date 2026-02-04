@@ -1,4 +1,4 @@
-from pythonCalculator.calculations import Calculator
+from calculations import Calculator
 
 calc = Calculator()
 
